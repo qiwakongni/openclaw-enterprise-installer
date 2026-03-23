@@ -1,0 +1,8 @@
+{
+  "name": "openclaw-enterprise-installer-sample",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "echo 'No node service configured yet.'"
+  }
+}
